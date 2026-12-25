@@ -40,7 +40,7 @@ Q 432 205.6 432 201.6
 L 432 171.2 
 Q 432 167.2 436 167.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #e2eff5"/>
+" clip-path="url(#p407a67141b)" style="fill: #e3eff5"/>
    </g>
    <g id="patch_3">
     <path d="M 536 167.2 
@@ -53,7 +53,7 @@ Q 532 205.6 532 201.6
 L 532 171.2 
 Q 532 167.2 536 167.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #d3e8f0"/>
+" clip-path="url(#p407a67141b)" style="fill: #d6e9f1"/>
    </g>
    <g id="patch_4">
     <path d="M 636 167.2 
@@ -70,17 +70,17 @@ z
    </g>
    <g id="patch_5">
     <path d="M 772 172.8 
-L 952 172.8 
-L 952 200 
+L 960 172.8 
+L 960 200 
 L 772 200 
 z
 " clip-path="url(#p407a67141b)" style="fill: #00629b"/>
    </g>
    <g id="patch_6">
-    <path d="M 952 172.8 
-L 1052 172.8 
-L 1052 200 
-L 952 200 
+    <path d="M 960 172.8 
+L 1054 172.8 
+L 1054 200 
+L 960 200 
 z
 " clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
@@ -108,7 +108,7 @@ Q 532 255.2 532 251.2
 L 532 220.8 
 Q 532 216.8 536 216.8 
 z
-" clip-path="url(#p407a67141b)" style="fill: #2f83af"/>
+" clip-path="url(#p407a67141b)" style="fill: #4491b8"/>
    </g>
    <g id="patch_9">
     <path d="M 636 216.8 
@@ -121,21 +121,21 @@ Q 632 255.2 632 251.2
 L 632 220.8 
 Q 632 216.8 636 216.8 
 z
-" clip-path="url(#p407a67141b)" style="fill: #c0deea"/>
+" clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
    <g id="patch_10">
     <path d="M 772 222.4 
-L 932 222.4 
-L 932 249.6 
+L 922.4 222.4 
+L 922.4 249.6 
 L 772 249.6 
 z
 " clip-path="url(#p407a67141b)" style="fill: #00629b"/>
    </g>
    <g id="patch_11">
-    <path d="M 932 222.4 
-L 972 222.4 
-L 972 249.6 
-L 932 249.6 
+    <path d="M 922.4 222.4 
+L 960 222.4 
+L 960 249.6 
+L 922.4 249.6 
 z
 " clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
@@ -150,7 +150,7 @@ Q 432 304.8 432 300.8
 L 432 270.4 
 Q 432 266.4 436 266.4 
 z
-" clip-path="url(#p407a67141b)" style="fill: #c0deea"/>
+" clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
    <g id="patch_13">
     <path d="M 536 266.4 
@@ -163,7 +163,7 @@ Q 532 304.8 532 300.8
 L 532 270.4 
 Q 532 266.4 536 266.4 
 z
-" clip-path="url(#p407a67141b)" style="fill: #d3e8f0"/>
+" clip-path="url(#p407a67141b)" style="fill: #d6e9f1"/>
    </g>
    <g id="patch_14">
     <path d="M 636 266.4 
@@ -176,21 +176,21 @@ Q 632 304.8 632 300.8
 L 632 270.4 
 Q 632 266.4 636 266.4 
 z
-" clip-path="url(#p407a67141b)" style="fill: #9bc8dc"/>
+" clip-path="url(#p407a67141b)" style="fill: #a7d0e0"/>
    </g>
    <g id="patch_15">
     <path d="M 772 272 
-L 852 272 
-L 852 299.2 
+L 866 272 
+L 866 299.2 
 L 772 299.2 
 z
 " clip-path="url(#p407a67141b)" style="fill: #00629b"/>
    </g>
    <g id="patch_16">
-    <path d="M 852 272 
-L 952 272 
-L 952 299.2 
-L 852 299.2 
+    <path d="M 866 272 
+L 941.2 272 
+L 941.2 299.2 
+L 866 299.2 
 z
 " clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
@@ -205,7 +205,7 @@ Q 432 354.4 432 350.4
 L 432 320 
 Q 432 316 436 316 
 z
-" clip-path="url(#p407a67141b)" style="fill: #e2eff5"/>
+" clip-path="url(#p407a67141b)" style="fill: #e3eff5"/>
    </g>
    <g id="patch_18">
     <path d="M 536 316 
@@ -218,7 +218,7 @@ Q 532 354.4 532 350.4
 L 532 320 
 Q 532 316 536 316 
 z
-" clip-path="url(#p407a67141b)" style="fill: #e2eff5"/>
+" clip-path="url(#p407a67141b)" style="fill: #e3eff5"/>
    </g>
    <g id="patch_19">
     <path d="M 636 316 
@@ -231,21 +231,21 @@ Q 632 354.4 632 350.4
 L 632 320 
 Q 632 316 636 316 
 z
-" clip-path="url(#p407a67141b)" style="fill: #9bc8dc"/>
+" clip-path="url(#p407a67141b)" style="fill: #87bdd4"/>
    </g>
    <g id="patch_20">
     <path d="M 772 321.6 
-L 852 321.6 
-L 852 348.8 
+L 866 321.6 
+L 866 348.8 
 L 772 348.8 
 z
 " clip-path="url(#p407a67141b)" style="fill: #00629b"/>
    </g>
    <g id="patch_21">
-    <path d="M 852 321.6 
-L 892 321.6 
-L 892 348.8 
-L 852 348.8 
+    <path d="M 866 321.6 
+L 903.6 321.6 
+L 903.6 348.8 
+L 866 348.8 
 z
 " clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
@@ -260,7 +260,7 @@ Q 432 404 432 400
 L 432 369.6 
 Q 432 365.6 436 365.6 
 z
-" clip-path="url(#p407a67141b)" style="fill: #e2eff5"/>
+" clip-path="url(#p407a67141b)" style="fill: #e3eff5"/>
    </g>
    <g id="patch_23">
     <path d="M 536 365.6 
@@ -273,7 +273,7 @@ Q 532 404 532 400
 L 532 369.6 
 Q 532 365.6 536 365.6 
 z
-" clip-path="url(#p407a67141b)" style="fill: #c0deea"/>
+" clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
    <g id="patch_24">
     <path d="M 636 365.6 
@@ -286,21 +286,21 @@ Q 632 404 632 400
 L 632 369.6 
 Q 632 365.6 636 365.6 
 z
-" clip-path="url(#p407a67141b)" style="fill: #d3e8f0"/>
+" clip-path="url(#p407a67141b)" style="fill: #d6e9f1"/>
    </g>
    <g id="patch_25">
     <path d="M 772 371.2 
-L 872 371.2 
-L 872 398.4 
+L 866 371.2 
+L 866 398.4 
 L 772 398.4 
 z
 " clip-path="url(#p407a67141b)" style="fill: #00629b"/>
    </g>
    <g id="patch_26">
-    <path d="M 872 371.2 
-L 892 371.2 
-L 892 398.4 
-L 872 398.4 
+    <path d="M 866 371.2 
+L 884.8 371.2 
+L 884.8 398.4 
+L 866 398.4 
 z
 " clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
@@ -315,7 +315,7 @@ Q 432 453.6 432 449.6
 L 432 419.2 
 Q 432 415.2 436 415.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #e2eff5"/>
+" clip-path="url(#p407a67141b)" style="fill: #e3eff5"/>
    </g>
    <g id="patch_28">
     <path d="M 536 415.2 
@@ -328,7 +328,7 @@ Q 532 453.6 532 449.6
 L 532 419.2 
 Q 532 415.2 536 415.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #e2eff5"/>
+" clip-path="url(#p407a67141b)" style="fill: #e3eff5"/>
    </g>
    <g id="patch_29">
     <path d="M 636 415.2 
@@ -341,21 +341,21 @@ Q 632 453.6 632 449.6
 L 632 419.2 
 Q 632 415.2 636 415.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #d3e8f0"/>
+" clip-path="url(#p407a67141b)" style="fill: #d6e9f1"/>
    </g>
    <g id="patch_30">
     <path d="M 772 420.8 
-L 832 420.8 
-L 832 448 
+L 828.4 420.8 
+L 828.4 448 
 L 772 448 
 z
 " clip-path="url(#p407a67141b)" style="fill: #00629b"/>
    </g>
    <g id="patch_31">
-    <path d="M 832 420.8 
-L 852 420.8 
-L 852 448 
-L 832 448 
+    <path d="M 828.4 420.8 
+L 847.2 420.8 
+L 847.2 448 
+L 828.4 448 
 z
 " clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
@@ -370,7 +370,7 @@ Q 432 503.2 432 499.2
 L 432 468.8 
 Q 432 464.8 436 464.8 
 z
-" clip-path="url(#p407a67141b)" style="fill: #d3e8f0"/>
+" clip-path="url(#p407a67141b)" style="fill: #d6e9f1"/>
    </g>
    <g id="patch_33">
     <path d="M 536 464.8 
@@ -400,8 +400,8 @@ z
    </g>
    <g id="patch_35">
     <path d="M 772 470.4 
-L 812 470.4 
-L 812 497.6 
+L 809.6 470.4 
+L 809.6 497.6 
 L 772 497.6 
 z
 " clip-path="url(#p407a67141b)" style="fill: #00629b"/>
@@ -420,7 +420,7 @@ L 177.6 548.8
 L 177.6 563.2 
 L 159.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #e2eff5"/>
+" clip-path="url(#p407a67141b)" style="fill: #e3eff5"/>
    </g>
    <g id="patch_38">
     <path d="M 179.2 548.8 
@@ -428,7 +428,7 @@ L 197.6 548.8
 L 197.6 563.2 
 L 179.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #d3e8f0"/>
+" clip-path="url(#p407a67141b)" style="fill: #d6e9f1"/>
    </g>
    <g id="patch_39">
     <path d="M 199.2 548.8 
@@ -436,7 +436,7 @@ L 217.6 548.8
 L 217.6 563.2 
 L 199.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #c0deea"/>
+" clip-path="url(#p407a67141b)" style="fill: #c8e3ed"/>
    </g>
    <g id="patch_40">
     <path d="M 219.2 548.8 
@@ -444,7 +444,7 @@ L 237.6 548.8
 L 237.6 563.2 
 L 219.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #9bc8dc"/>
+" clip-path="url(#p407a67141b)" style="fill: #a7d0e0"/>
    </g>
    <g id="patch_41">
     <path d="M 239.2 548.8 
@@ -452,7 +452,7 @@ L 257.6 548.8
 L 257.6 563.2 
 L 239.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #78b3ce"/>
+" clip-path="url(#p407a67141b)" style="fill: #87bdd4"/>
    </g>
    <g id="patch_42">
     <path d="M 259.2 548.8 
@@ -460,7 +460,7 @@ L 277.6 548.8
 L 277.6 563.2 
 L 259.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #549cbf"/>
+" clip-path="url(#p407a67141b)" style="fill: #65a8c7"/>
    </g>
    <g id="patch_43">
     <path d="M 279.2 548.8 
@@ -468,7 +468,7 @@ L 297.6 548.8
 L 297.6 563.2 
 L 279.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #2f83af"/>
+" clip-path="url(#p407a67141b)" style="fill: #4491b8"/>
    </g>
    <g id="patch_44">
     <path d="M 299.2 548.8 
@@ -476,7 +476,7 @@ L 317.6 548.8
 L 317.6 563.2 
 L 299.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #08689f"/>
+" clip-path="url(#p407a67141b)" style="fill: #227aaa"/>
    </g>
    <g id="patch_45">
     <path d="M 319.2 548.8 
@@ -484,7 +484,7 @@ L 337.6 548.8
 L 337.6 563.2 
 L 319.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #075384"/>
+" clip-path="url(#p407a67141b)" style="fill: #00619a"/>
    </g>
    <g id="patch_46">
     <path d="M 339.2 548.8 
@@ -492,7 +492,7 @@ L 357.6 548.8
 L 357.6 563.2 
 L 339.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #0f3f67"/>
+" clip-path="url(#p407a67141b)" style="fill: #084f7f"/>
    </g>
    <g id="patch_47">
     <path d="M 359.2 548.8 
@@ -500,9 +500,17 @@ L 377.6 548.8
 L 377.6 563.2 
 L 359.2 563.2 
 z
-" clip-path="url(#p407a67141b)" style="fill: #182b49"/>
+" clip-path="url(#p407a67141b)" style="fill: #103d64"/>
    </g>
    <g id="patch_48">
+    <path d="M 379.2 548.8 
+L 397.6 548.8 
+L 397.6 563.2 
+L 379.2 563.2 
+z
+" clip-path="url(#p407a67141b)" style="fill: #182b49"/>
+   </g>
+   <g id="patch_49">
     <path d="M 772 548.8 
 L 790.4 548.8 
 L 790.4 563.2 
@@ -510,7 +518,7 @@ L 772 563.2
 z
 " clip-path="url(#p407a67141b)" style="fill: #00629b"/>
    </g>
-   <g id="patch_49">
+   <g id="patch_50">
     <path d="M 940 548.8 
 L 958.4 548.8 
 L 958.4 563.2 
@@ -525,7 +533,7 @@ L 1104 111.2
    </g>
    <g id="line2d_2">
     <path d="M 772 510.4 
-L 1052 510.4 
+L 1054 510.4 
 " clip-path="url(#p407a67141b)" style="fill: none; stroke: #d9e2eb; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
@@ -564,16 +572,16 @@ L 1104 581.6
     <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="576" y="191.830469" transform="rotate(-0 576 191.830469)">2</text>
    </g>
    <g id="text_11">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="676" y="191.830469" transform="rotate(-0 676 191.830469)">11</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="676" y="191.830469" transform="rotate(-0 676 191.830469)">12</text>
    </g>
    <g id="text_12">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="862" y="190.796094" transform="rotate(-0 862 190.796094)">9</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="866" y="190.796094" transform="rotate(-0 866 190.796094)">10</text>
    </g>
    <g id="text_13">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="1002" y="190.796094" transform="rotate(-0 1002 190.796094)">5</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="1007" y="190.796094" transform="rotate(-0 1007 190.796094)">5</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="1062.4" y="191.830469" transform="rotate(-0 1062.4 191.830469)">14</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="1064.4" y="191.830469" transform="rotate(-0 1064.4 191.830469)">15</text>
    </g>
    <g id="text_15">
     <text style="font-size: 19px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="52.8" y="240.913281" transform="rotate(-0 52.8 240.913281)">Memory System &amp; Architecture</text>
@@ -588,13 +596,13 @@ L 1104 581.6
     <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="676" y="241.430469" transform="rotate(-0 676 241.430469)">3</text>
    </g>
    <g id="text_19">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="852" y="240.396094" transform="rotate(-0 852 240.396094)">8</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="847.2" y="240.396094" transform="rotate(-0 847.2 240.396094)">8</text>
    </g>
    <g id="text_20">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="952" y="240.396094" transform="rotate(-0 952 240.396094)">2</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="941.2" y="240.396094" transform="rotate(-0 941.2 240.396094)">2</text>
    </g>
    <g id="text_21">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="982.4" y="241.430469" transform="rotate(-0 982.4 241.430469)">10</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="970.4" y="241.430469" transform="rotate(-0 970.4 241.430469)">10</text>
    </g>
    <g id="text_22">
     <text style="font-size: 19px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="52.8" y="290.513281" transform="rotate(-0 52.8 290.513281)">Efficient ML</text>
@@ -609,13 +617,13 @@ L 1104 581.6
     <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="676" y="291.030469" transform="rotate(-0 676 291.030469)">4</text>
    </g>
    <g id="text_26">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="812" y="289.996094" transform="rotate(-0 812 289.996094)">4</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="819" y="289.996094" transform="rotate(-0 819 289.996094)">5</text>
    </g>
    <g id="text_27">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="902" y="289.996094" transform="rotate(-0 902 289.996094)">5</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="903.6" y="289.996094" transform="rotate(-0 903.6 289.996094)">4</text>
    </g>
    <g id="text_28">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="962.4" y="291.030469" transform="rotate(-0 962.4 291.030469)">9</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="951.6" y="291.030469" transform="rotate(-0 951.6 291.030469)">9</text>
    </g>
    <g id="text_29">
     <text style="font-size: 19px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="52.8" y="340.113281" transform="rotate(-0 52.8 340.113281)">AI for Chip Design and Verification</text>
@@ -627,16 +635,16 @@ L 1104 581.6
     <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="576" y="340.630469" transform="rotate(-0 576 340.630469)">1</text>
    </g>
    <g id="text_32">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="676" y="340.630469" transform="rotate(-0 676 340.630469)">4</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="676" y="340.630469" transform="rotate(-0 676 340.630469)">5</text>
    </g>
    <g id="text_33">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="812" y="339.596094" transform="rotate(-0 812 339.596094)">4</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="819" y="339.596094" transform="rotate(-0 819 339.596094)">5</text>
    </g>
    <g id="text_34">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="872" y="339.596094" transform="rotate(-0 872 339.596094)">2</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="884.8" y="339.596094" transform="rotate(-0 884.8 339.596094)">2</text>
    </g>
    <g id="text_35">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="902.4" y="340.630469" transform="rotate(-0 902.4 340.630469)">6</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="914" y="340.630469" transform="rotate(-0 914 340.630469)">7</text>
    </g>
    <g id="text_36">
     <text style="font-size: 19px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="52.8" y="389.713281" transform="rotate(-0 52.8 389.713281)">Smart Applications</text>
@@ -651,13 +659,13 @@ L 1104 581.6
     <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="676" y="390.230469" transform="rotate(-0 676 390.230469)">2</text>
    </g>
    <g id="text_40">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="822" y="389.196094" transform="rotate(-0 822 389.196094)">5</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="819" y="389.196094" transform="rotate(-0 819 389.196094)">5</text>
    </g>
    <g id="text_41">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="882" y="389.196094" transform="rotate(-0 882 389.196094)">1</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="875.4" y="389.196094" transform="rotate(-0 875.4 389.196094)">1</text>
    </g>
    <g id="text_42">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="902.4" y="390.230469" transform="rotate(-0 902.4 390.230469)">6</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="895.2" y="390.230469" transform="rotate(-0 895.2 390.230469)">6</text>
    </g>
    <g id="text_43">
     <text style="font-size: 19px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="52.8" y="439.313281" transform="rotate(-0 52.8 439.313281)">AI for Software Programming</text>
@@ -672,13 +680,13 @@ L 1104 581.6
     <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="676" y="439.830469" transform="rotate(-0 676 439.830469)">2</text>
    </g>
    <g id="text_47">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="802" y="438.796094" transform="rotate(-0 802 438.796094)">3</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="800.2" y="438.796094" transform="rotate(-0 800.2 438.796094)">3</text>
    </g>
    <g id="text_48">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="842" y="438.796094" transform="rotate(-0 842 438.796094)">1</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="837.8" y="438.796094" transform="rotate(-0 837.8 438.796094)">1</text>
    </g>
    <g id="text_49">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="862.4" y="439.830469" transform="rotate(-0 862.4 439.830469)">4</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="857.6" y="439.830469" transform="rotate(-0 857.6 439.830469)">4</text>
    </g>
    <g id="text_50">
     <text style="font-size: 19px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="52.8" y="488.913281" transform="rotate(-0 52.8 488.913281)">Other</text>
@@ -693,22 +701,22 @@ L 1104 581.6
     <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #182b49" x="676" y="489.430469" transform="rotate(-0 676 489.430469)">0</text>
    </g>
    <g id="text_54">
-    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="792" y="488.396094" transform="rotate(-0 792 488.396094)">2</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #ffffff" x="790.8" y="488.396094" transform="rotate(-0 790.8 488.396094)">2</text>
    </g>
    <g id="text_55">
-    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="822.4" y="489.430469" transform="rotate(-0 822.4 489.430469)">2</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #182b49" x="820" y="489.430469" transform="rotate(-0 820 489.430469)">2</text>
    </g>
    <g id="text_56">
     <text style="font-size: 12px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #64748b" x="772" y="527.903125" transform="rotate(-0 772 527.903125)">0</text>
    </g>
    <g id="text_57">
-    <text style="font-size: 12px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #64748b" x="852" y="527.903125" transform="rotate(-0 852 527.903125)">4</text>
+    <text style="font-size: 12px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #64748b" x="866" y="527.903125" transform="rotate(-0 866 527.903125)">5</text>
    </g>
    <g id="text_58">
-    <text style="font-size: 12px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #64748b" x="932" y="527.903125" transform="rotate(-0 932 527.903125)">8</text>
+    <text style="font-size: 12px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #64748b" x="960" y="527.903125" transform="rotate(-0 960 527.903125)">10</text>
    </g>
    <g id="text_59">
-    <text style="font-size: 12px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #64748b" x="1012" y="527.903125" transform="rotate(-0 1012 527.903125)">12</text>
+    <text style="font-size: 12px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: middle; fill: #64748b" x="1054" y="527.903125" transform="rotate(-0 1054 527.903125)">15</text>
    </g>
    <g id="text_60">
     <text style="font-size: 12px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #64748b" x="48" y="559.103125" transform="rotate(-0 48 559.103125)">Annual count</text>
@@ -717,7 +725,7 @@ L 1104 581.6
     <text style="font-size: 11px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: end; fill: #64748b" x="132.8" y="558.844531" transform="rotate(-0 132.8 558.844531)">0</text>
    </g>
    <g id="text_62">
-    <text style="font-size: 11px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #64748b" x="385.6" y="558.844531" transform="rotate(-0 385.6 558.844531)">11</text>
+    <text style="font-size: 11px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #64748b" x="405.6" y="558.844531" transform="rotate(-0 405.6 558.844531)">12</text>
    </g>
    <g id="text_63">
     <text style="font-size: 13px; font-family: Arial, 'Liberation Sans', sans-serif, sans-serif; text-anchor: start; fill: #64748b" x="798.4" y="559.361719" transform="rotate(-0 798.4 559.361719)">Publications</text>
